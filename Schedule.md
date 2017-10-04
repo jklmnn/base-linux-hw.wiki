@@ -16,11 +16,11 @@
 |14|evaluate how the Linux dma mechanisms can interface with the RM session, create an rm session component without iommu support (if available it should be possible to disable it)|
 |15|evaluate how iommu support can be added to the RM session, if feasible add it|
 |16|find a feasible example driver to test DMA support, if this is not possible create a stripped down/non-functional driver to test|
-|17||
-|18||
-|19||
-|20||
-|21||
+|17|evaluate how exactly PCI devices are managed in Linux (platform_device?), evaluate how this could be mapped to Genodes platform driver|
+|18|implement a mapping of Linux and Genodes platform drivers (if possible), test by reading out PCI device IDs, configuration data|
+|19|test with a PCI device driver (i915?), verify working state|
+|20|evaluate minimized Linux kernel, build a minimized example|
+|21|test minimized kernel with known working drivers, adapt kconfig to add missing interfaces|
 |22||
 |23||
 |24||
