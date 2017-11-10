@@ -5,3 +5,5 @@ Welcome to the base-linux-hw wiki!
 [[Schedule]]
 
 [[Booting Linux]]
+
+[[X260]]
