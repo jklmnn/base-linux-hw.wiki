@@ -1,19 +1,4 @@
-|driver|acpi|hip|mmio|io ports|irq|dma|pci|
-|-|-|-|-|-|-|-|-|
-|dde_linux/src/drivers/framebuffer/intel|||x||x||x|
-|repos/dde_linux/src/drivers/usb||||||||
-|repos/dde_linux/src/drivers/usb_net_stat||||||||
-|repos/dde_linux/src/drivers/wifi||||||||
-|repos/libports/src/drivers/framebuffer/vesa|||x|x|||x|
-|repos/os/src/drivers/acpi/spec/x86|x|||||||
-|repos/os/src/drivers/ahci|||x||x|||
-|repos/os/src/drivers/audio/spec/linux||||||||
-|repos/os/src/drivers/framebuffer/boot||x|x||||||
-|repos/os/src/drivers/gpu/intel|||x||x||x|
-|repos/os/src/drivers/input/spec/ps2/x86||||x|x||x|
-|repos/os/src/drivers/platform/spec/x86|||x||x||x|
-|repos/os/src/drivers/rtc/spec/x86||||x||||
-|repos/os/src/drivers/sd_card|||||||
-|repos/os/src/drivers/timer/hw||||||||
-|repos/os/src/drivers/timer/linux/||||||||
-|genode/repos/os/src/drivers/uart/spec/x86||||x|||
+|          | Timer | IO_PORT | IO_MEM | IRQ | Platform | P(IO_PORT) | P(IO_MEM) | P(IRQ) |
+|:--------:|:-----:|:-------:|:------:|:---:|:--------:|:----------:|:---------:|:------:|
+|  usb_drv |   x   |         |        |     |     x    |      x     |     x     |    x   |
+| intel_fb |   x   |         |    x   |     |     x    |            |           |        |
