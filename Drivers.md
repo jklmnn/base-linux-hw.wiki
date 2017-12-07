@@ -5,7 +5,7 @@
 |  fb_boot_drv |   x   |         |    x   |     |          |            |           |        |
 |    rtc_drv   |       |    x    |        |     |          |            |           |        |
 |    usb_drv   |   x   |         |        |     |     x    |      x     |     x     |    x   |
-|   intel_fb   |   x   |         |    x   |     |     x    |            |           |        |
+|   intel_fb   |   x   |         |    x   |     |     x    |      x     |     x     |        |
 |   ahci_drv   |   x   |         |    x   |     |     x    |      x     |     x     |    x   |
 |    fb_drv    |   x   |    x    |    x   |     |     x    |      x     |           |        |
 |    nic_drv   |   x   |         |        |     |     x    |      x     |     x     |    x   |
