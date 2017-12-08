@@ -9,5 +9,3 @@
 |   ahci_drv   |   x   |         |    x   |     |     x    |      x     |     x     |    x   |
 |    fb_drv    |   x   |    x    |    x   |     |     x    |      x     |           |        |
 |    nic_drv   |   x   |         |        |     |     x    |      x     |     x     |    x   |
-
-Note: The platform driver itself only needs the IO_PORT session. But it requires a Rom provided by acpi_drv which needs an IO_MEM session. To enable platform functionality, IO_MEM is required to work unless there is a config available that doesn't depend on acpi_drv.
