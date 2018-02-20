@@ -9,3 +9,4 @@
 |   ahci_drv   |   x   |         |    x   |     |     x    |      x     |     x     |    x   |
 |    fb_drv    |   x   |    x    |    x   |     |     x    |      x     |           |        |
 |    nic_drv   |   x   |         |        |     |     x    |      x     |     x     |    x   |
+|   audio_drv  |   x   |         |        |     |     x    |      x     |     x     |    x   |
