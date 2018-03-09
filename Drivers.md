@@ -10,3 +10,4 @@
 |    fb_drv    |   x   |    x    |    x   |     |     x    |      x     |           |        |
 |    nic_drv   |   x   |         |        |     |     x    |      x     |     x     |    x   |
 |   audio_drv  |   x   |         |        |     |     x    |      x     |     x     |    x   |
+|    ps2_drv   |       |    x    |        |     |     x    |      x     |           |    x   |
