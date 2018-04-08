@@ -176,3 +176,41 @@ cpp:          20697 (47.81%)
 
 Total Physical Source Lines of Code (SLOC)                = 43,292
 ```
+
+# Linux
+
+## Kernel
+
+Files:
+ - vmlinux
+
+```
+SLOC    Directory       SLOC-by-Language (Sorted)
+309189  src             ansic=306871,asm=2318
+
+Totals grouped by language (dominant language first):
+ansic:       306871 (99.25%)
+asm:           2318 (0.75%)
+
+Total Physical Source Lines of Code (SLOC)                = 309,189
+generated using David A. Wheeler's 'SLOCCount'.
+```
+
+## Base
+
+Files:
+ - log.core
+ - ld-linux.lib.so
+
+```
+SLOC    Directory       SLOC-by-Language (Sorted)
+28300   src             cpp=21946,ansic=6295,asm=59
+
+Totals grouped by language (dominant language first):
+cpp:          21946 (77.55%)
+ansic:         6295 (22.24%)
+asm:             59 (0.21%)
+
+Total Physical Source Lines of Code (SLOC)                = 28,300
+generated using David A. Wheeler's 'SLOCCount'.
+```
