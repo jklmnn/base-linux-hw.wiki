@@ -7,3 +7,5 @@ Welcome to the base-linux-hw wiki!
 [[Booting Linux]]
 
 [[X260]]
+
+[[Kernels]]
