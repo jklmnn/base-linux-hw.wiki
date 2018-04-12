@@ -54,9 +54,7 @@ generated using David A. Wheeler's 'SLOCCount'.
 ## Kernel
 
 Files:
- - log.bootstrap
-
-Even though the file is not stripped the object dump does not contain any paths.
+ - none
 
 ## Base
 
@@ -186,13 +184,13 @@ Files:
 
 ```
 SLOC    Directory       SLOC-by-Language (Sorted)
-309189  src             ansic=306871,asm=2318
+295741  src             ansic=293625,asm=2116
 
 Totals grouped by language (dominant language first):
-ansic:       306871 (99.25%)
-asm:           2318 (0.75%)
+ansic:       293625 (99.28%)
+asm:           2116 (0.72%)
 
-Total Physical Source Lines of Code (SLOC)                = 309,189
+Total Physical Source Lines of Code (SLOC)                = 295,741
 generated using David A. Wheeler's 'SLOCCount'.
 ```
 
