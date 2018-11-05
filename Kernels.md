@@ -74,7 +74,7 @@ Total Physical Source Lines of Code (SLOC)                = 28,288
 generated using David A. Wheeler's 'SLOCCount'.
 ```
 
-# Fiasco.OC
+# Fiasco.OC (with JDB)
 
 ## Kernel
 
@@ -125,6 +125,62 @@ ansic:        19658 (20.40%)
 asm:           1026 (1.06%)
 
 Total Physical Source Lines of Code (SLOC)                = 96,342
+```
+
+# Fiasco.OC (without JDB)
+
+## Kernel
+
+Files:
+ - fiasco.image
+ - bootstrap
+ - sigma0
+
+```
+SLOC    Directory       SLOC-by-Language (Sorted)
+41681   src             cpp=34440,ansic=6215,asm=1026
+
+Totals grouped by language (dominant language first):
+cpp:          34440 (82.63%)
+ansic:         6215 (14.91%)
+asm:           1026 (2.46%)
+
+Total Physical Source Lines of Code (SLOC)                = 41,681
+generated using David A. Wheeler's 'SLOCCount'.
+```
+
+## Base
+
+Files:
+ - log.core
+ - ld-foc.lib.so
+
+```
+SLOC    Directory       SLOC-by-Language (Sorted)
+27848   src             cpp=20134,ansic=7559,pascal=82,asm=73
+
+Totals grouped by language (dominant language first):
+cpp:          20134 (72.30%)
+ansic:         7559 (27.14%)
+pascal:          82 (0.29%)
+asm:             73 (0.26%)
+
+Total Physical Source Lines of Code (SLOC)                = 27,848
+generated using David A. Wheeler's 'SLOCCount'.
+```
+
+## Accumulated
+```
+SLOC    Directory       SLOC-by-Language (Sorted)
+68141   src             cpp=54574,ansic=12386,asm=1099,pascal=82
+
+Totals grouped by language (dominant language first):
+cpp:          54574 (80.09%)
+ansic:        12386 (18.18%)
+asm:           1099 (1.61%)
+pascal:          82 (0.12%)
+
+Total Physical Source Lines of Code (SLOC)                = 68,141
 ```
 
 # seL4
